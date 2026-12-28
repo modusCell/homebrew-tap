@@ -1,6 +1,6 @@
 cask "meshhop" do
-  version "1.0.1"
-  sha256 "b228deba34d0adf49638316aa78d6a6a92e75824d39b873c8e1e7c99956cd241"
+  version "1.0.2"
+  sha256 "57ed9353ff8a655dbd90ef0c0371dfcac3dbcb2063d2bf5777a0c0b7ebf69355"
 
   url "https://meshhop.app/download/MeshHop-#{version}.dmg"
   name "MeshHop"
